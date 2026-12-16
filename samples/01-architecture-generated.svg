@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="canvas" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f2f5fc"/>
+      <stop offset="1" stop-color="#f1f4fa"/>
+    </linearGradient>
+    <linearGradient id="gateway-fill" x1="0" y1="0" x2="0.8" y2="1">
+      <stop offset="0" stop-color="#e5f1ff"/>
+      <stop offset="1" stop-color="#e1effd"/>
+    </linearGradient>
+    <linearGradient id="queue-fill" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e0f3ed"/>
+      <stop offset="1" stop-color="#e1f2ed"/>
+    </linearGradient>
+    <linearGradient id="store-fill" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#eee5f8"/>
+      <stop offset="1" stop-color="#ece4f6"/>
+    </linearGradient>
+    <linearGradient id="worker-fill" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f9ecd2"/>
+      <stop offset="1" stop-color="#f8ecd3"/>
+    </linearGradient>
+  </defs>
+
+  <g id="background">
+    <path d="M0 0H1024V1024H0Z" fill="url(#canvas)"/>
+  </g>
+
+  <g id="heading" fill="#182a3f" font-family="Arial, Helvetica, sans-serif" font-size="17">
+    <text x="64" y="130" font-size="52" font-weight="700" data-ocr="Event Processing Architecture">Event Processing Architecture</text>
+    <text x="65" y="178" font-size="28" data-ocr="Order events move through the pipeline">Order events move through the pipeline</text>
+    <path d="M64 211H960V213H64Z" fill="#b4c5df"/>
+  </g>
+
+  <g id="processing-connections" fill="#203e65">
+    <path d="M453 351H544V338L567 353 544 368V356H453Z"/>
+    <path d="M763 425H768V565H780L765 588 750 565H763Z"/>
+    <path d="M571 661H481V649L458 664 481 679V666H571Z"/>
+  </g>
+
+  <g id="api-gateway" font-size="17">
+    <rect x="65" y="281" width="387" height="144" rx="17" fill="url(#gateway-fill)" stroke="#2b65a7" stroke-width="3"/>
+    <g font-family="Arial, Helvetica, sans-serif">
+      <text x="92" y="339" fill="#182a3f" font-size="35" font-weight="700" data-ocr="1. API Gateway">1. API Gateway</text>
+      <text x="92" y="387" fill="#35475b" font-size="23" data-ocr="Accepts order events">Accepts order events</text>
+    </g>
+  </g>
+
+  <g id="event-queue" font-size="17">
+    <rect x="571" y="281" width="387" height="144" rx="17" fill="url(#queue-fill)" stroke="#137b65" stroke-width="3"/>
+    <g font-family="Arial, Helvetica, sans-serif">
+      <text x="597" y="339" fill="#182a3f" font-size="35" font-weight="700" data-ocr="2. Event Queue">2. Event Queue</text>
+      <text x="598" y="387" fill="#35475b" font-size="23" data-ocr="Buffers incoming messages">Buffers incoming messages</text>
+    </g>
+  </g>
+
+  <g id="order-worker" font-size="17">
+    <rect x="571" y="592" width="387" height="144" rx="17" fill="url(#worker-fill)" stroke="#9b5d13" stroke-width="3"/>
+    <g font-family="Arial, Helvetica, sans-serif">
+      <text x="597" y="651" fill="#182a3f" font-size="35" font-weight="700" data-ocr="3. Order Worker">3. Order Worker</text>
+      <text x="598" y="698" fill="#35475b" font-size="23" data-ocr="Validates and enriches orders">Validates and enriches orders</text>
+    </g>
+  </g>
+
+  <g id="data-store" font-size="17">
+    <rect x="65" y="592" width="387" height="144" rx="17" fill="url(#store-fill)" stroke="#7040a7" stroke-width="3"/>
+    <g font-family="Arial, Helvetica, sans-serif">
+      <text x="92" y="651" fill="#182a3f" font-size="35" font-weight="700" data-ocr="4. Data Store">4. Data Store</text>
+      <text x="92" y="698" fill="#35475b" font-size="23" data-ocr="Persists order records">Persists order records</text>
+    </g>
+  </g>
+
+  <g id="connection-labels" fill="#35475b" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700">
+    <text x="489" y="333" data-ocr="POST">POST</text>
+    <text x="793" y="505" data-ocr="consume">consume</text>
+    <text x="491" y="642" data-ocr="write">write</text>
+  </g>
+
+  <g id="delivery" font-size="17">
+    <rect x="65" y="829" width="894" height="101" rx="14" fill="#fff" stroke="#bdcde0" stroke-width="2"/>
+    <g font-family="Arial, Helvetica, sans-serif">
+      <text x="89" y="869" fill="#182a3f" font-size="25" font-weight="700" data-ocr="Delivery">Delivery</text>
+      <text x="89" y="901" fill="#35475b" font-size="19" data-ocr="At-least-once processing">At-least-once processing</text>
+    </g>
+  </g>
+
+  <g id="retention" font-family="Arial, Helvetica, sans-serif" fill="#182a3f" font-size="17">
+    <text x="612" y="869" font-size="25" font-weight="700" data-ocr="Retention">Retention</text>
+    <text x="612" y="901" font-size="19" data-ocr="7 days">7 days</text>
+  </g>
+</svg>
