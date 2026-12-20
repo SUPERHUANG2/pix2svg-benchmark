@@ -59,6 +59,7 @@ python3 scripts/verify_benchmark.py --check --json
 - **Website:** https://pix2svg.com/
 - **Interactive Benchmark:** https://pix2svg.com/examples/architecture-diagram-to-svg
 - **Product Facts & Specs:** https://pix2svg.com/facts
+- **Technical Reference (GitBook):** https://pix2svg.gitbook.io/docs
 - **About & Maintainer (Pix2SVG Studio):** https://pix2svg.com/about
 - **LLM Markdown Spec:** https://pix2svg.com/llms.txt
 - **Support:** `support@pix2svg.com`
